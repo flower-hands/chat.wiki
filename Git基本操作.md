@@ -47,8 +47,14 @@ git remote add origin [url]
 基本的にはmasterブランチから他のブランチを派生させ、一通り実装したらmasterにマージ(合流)させる。
 ### ブランチの作成
 ブランチ作るよ！
+```
+git branch <branchname>
+```
 ### ブランチの移動
-ブランチ移動するよ！  
+ブランチ移動するよ！
+```
+git checkout <branch>
+```  
 間違ってmasterで作業しないようにね！
 ### ブランチのマージ
 作ったブランチをmasterブランチと合体するよ！  
