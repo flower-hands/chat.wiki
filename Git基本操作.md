@@ -50,10 +50,22 @@ git remote add origin [url]
 ```
 git branch <branchname>
 ```
+###ローカルブランチの確認
+```
+git branch
+```
+###リモートブランチの確認
+```
+git branch -r
+```
+###ブランチの一覧
+```
+git branch -a
+```
 ### ブランチの移動
 ブランチ移動するよ！
 ```
-git checkout <branch>
+git checkout [branch]
 ```  
 間違ってmasterで作業しないようにね！
 ### ブランチのマージ
@@ -61,3 +73,18 @@ git checkout <branch>
 ここで臼田は大量のコンフリクト(競合)を起こすよ！
 ### ブランチの削除
 使い終わったらブランチは消そうね！
+```
+git branch -d [branchname]
+```
+###リモートブランチの削除
+```
+git push origin :[branchname]
+```
+###作業ブランチを最新にする
+```
+git fetch
+```
+###ブランチの派生元ブランチを変更
+```
+git rebase [branchname]
+```
