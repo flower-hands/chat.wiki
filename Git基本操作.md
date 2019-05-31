@@ -50,15 +50,15 @@ git remote add origin [url]
 ```
 git branch <branchname>
 ```
-###ローカルブランチの確認
+### ローカルブランチの確認
 ```
 git branch
 ```
-###リモートブランチの確認
+### リモートブランチの確認
 ```
 git branch -r
 ```
-###ブランチの一覧
+### ブランチの一覧
 ```
 git branch -a
 ```
@@ -76,15 +76,11 @@ git checkout [branch]
 ```
 git branch -d [branchname]
 ```
-###リモートブランチの削除
+### 作業ブランチを最新にする
 ```
-git push origin :[branchname]
+git fetch 
 ```
-###作業ブランチを最新にする
-```
-git fetch
-```
-###ブランチの派生元ブランチを変更
+### ブランチの派生元ブランチを変更
 ```
 git rebase [branchname]
 ```
