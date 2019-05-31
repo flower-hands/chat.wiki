@@ -48,7 +48,7 @@ git remote add origin [url]
 ### ブランチの作成
 ブランチ作るよ！
 ```
-git branch <branchname>
+git branch [branchname]
 ```
 ### ローカルブランチの確認
 ```
