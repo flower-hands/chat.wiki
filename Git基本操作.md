@@ -84,3 +84,9 @@ git fetch
 ```
 git rebase [branchname]
 ```
+### ブランチの掃除
+リモートで消したブランチが、ブランチの一覧を表示した時に残ってしまっているのを消す
+```
+git fetch -p
+git fetch --prune
+```
